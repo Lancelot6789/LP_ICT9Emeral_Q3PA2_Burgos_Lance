@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Activity 2</title>
+    <center>
+    <style>
+        .container {
+            height: 390px;
+            max-width: 50%;
+            background-color: blue;
+            text-align: center;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            border-radius: 20px;
+            padding: 10px;
+            margin-top: 150px;
+            border: 2px blue;
+        }
+        h1{
+            border: 2px burlywood;
+            background-color:brown;
+            border-radius: 20px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+        }
+        #display{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 50px;
+        }
+        button{
+            background-color: orange;
+            border-radius: 20px;
+        }
+        p{
+            color: azure;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Basic Calculator</h1>
+        <p id="Answer"> Click this botton to show the answer of five numbers</p>
+        <script>
+            let a = 20;
+            let b = 10; 
+            let c = 10; 
+            let d = 10; 
+            let e = 17;  
+            let Answer = a + b + c + d + e ;
+        </script>
+        <button type="button" onclick="document.getElementById('Answer').innerHTML='<kbd>' + Answer + '</kbd>'"> Answer</button>
+        <br><br><br>
+        <p id="sum">Click this botton to show the answer of five numbers</p>
+        <script>
+            let f = 16;
+            let g = 14; 
+            let h = 30; 
+            let i = 2; 
+            let j = 5;  
+            let sum = a + b + c + d + e ;
+        </script>
+        <button type="button" onclick="document.getElementById('sum').innerHTML='<kbd>' + sum + '</kbd>'"> sum</button>
+        <br><br><br>
+        <p id="rewsnA">Click this botton to show the answer of five numbers</p>
+        <script>
+            let k = 26;
+            let l = 4; 
+            let m = 15; 
+            let n = 15; 
+            let o = 7;  
+            let rewsnA = a + b + c + d + e ;
+        </script>
+        <button type="button" onclick="document.getElementById('rewsnA').innerHTML='<kbd>' + rewsnA + '</kbd>'"> rewsnA</button>
+        <br><br><br>
+        <p id="rewsnA"></p>
+    </div>
+</center>
+</body>
+</html>
